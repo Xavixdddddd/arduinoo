@@ -58,7 +58,7 @@ El LED RGB integra tres diodos internos (Rojo, Verde y Azul) que se controlan me
 3. Confirmar que el brillo de los tres canales es uniforme gracias a las resistencias de 220 Ω.
 
 ![](RGB.jpeg)
-![](RGB.png.jpeg)
+
 ![](rgb.gif)
 
 ---
@@ -104,6 +104,7 @@ El siguiente código muestra la función encargada de calcular el degradado crom
 
 ![](.gitbook/assets/gradiente.gif.gif)
 
+![](RGB.png.jpeg)
 ---
 
 ## 3. DIAGRAMAS LÓGICOS
