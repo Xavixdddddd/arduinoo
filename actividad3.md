@@ -41,15 +41,16 @@ El LED RGB integra tres diodos internos (Rojo, Verde y Azul) que se controlan me
 
 ##### A. Luz Verde Fija (`GreenLight.ino`)
 
-![](.gitbook/assets/tercero.png)
+![](Tercero.png)
+![](Tercero2.png)
 
 ##### B. Colores Aleatorios - ESP32 Wrover (`ColorfulLight.ino`)
 
-![](.gitbook/assets/primero.png)
+![](Primero.png)
 
 ##### C. Colores Aleatorios - ESP32-S3 (`Sketch_05.1_RandomColorLight.ino`)
 
-![](.gitbook/assets/tercero2.png)
+![](Segundo.png)
 
 **Importante:** El montaje debe utilizar los GPIO indicados en el programa. Si se cambia entre la placa WROVER (`19, 18, 5`) y la ESP32-S3 (`38, 39, 40`), hay que actualizar los números en `ledPins[]`.
 
@@ -59,9 +60,9 @@ El LED RGB integra tres diodos internos (Rojo, Verde y Azul) que se controlan me
 2. Cargar `ColorfulLight` y verificar que el LED cambia de color aleatoriamente cada 200 ms.
 3. Confirmar que el brillo de los tres canales es uniforme gracias a las resistencias de 220 Ω.
 
-![](.gitbook/assets/foto1.jpg)
-![](.gitbook/assets/foto2.jpg)
-![](.gitbook/assets/rgb.gif)
+![](RGB.jpeg)
+![](RGB.png.jpeg)
+![](rgb.gif)
 
 ---
 
