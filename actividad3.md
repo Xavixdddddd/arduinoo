@@ -48,9 +48,6 @@ El LED RGB integra tres diodos internos (Rojo, Verde y Azul) que se controlan me
 
 ![](Primero.png)
 
-##### C. Colores Aleatorios - ESP32-S3 (`Sketch_05.1_RandomColorLight.ino`)
-
-![](Segundo.png)
 
 **Importante:** El montaje debe utilizar los GPIO indicados en el programa. Si se cambia entre la placa WROVER (`19, 18, 5`) y la ESP32-S3 (`38, 39, 40`), hay que actualizar los números en `ledPins[]`.
 
@@ -97,7 +94,7 @@ Al ejecutar el bucle con pausas cortas (`delay(10)`), el ojo humano percibe un e
 
 El siguiente código muestra la función encargada de calcular el degradado cromático:
 
-![](.gitbook/assets/segundo.png)
+![](segundo.png)
 
 #### Comprobaciones
 
@@ -105,28 +102,13 @@ El siguiente código muestra la función encargada de calcular el degradado crom
 2. Verificar que pasa por todos los colores del espectro (rojo, amarillo, verde, cian, azul y magenta).
 3. Comprobar que el ciclo se repite de forma infinita y fluida.
 
-![](.gitbook/assets/gradient.gif)
+![](.gitbook/assets/gradiente.gif.gif)
 
 ---
 
 ## 3. DIAGRAMAS LÓGICOS
 
-#### Diagrama lógico de COLORFUL LIGHT
-
-```text
-[Inicio] ──> [Configurar canales PWM (R, G, B)] ──> [Generar color fijo o random(0,256)] ──> [Escribir PWM invertido (255 - color)] ──> [Esperar 200ms] ──┐
-                                                              ▲                                                                                       │
-                                                              └───────────────────────────────────────────────────────────────────────────────────────┘
-```
-
-#### Diagrama lógico de WHEEL COLOR
-
-```text
-[Inicio] ──> [Configurar canales PWM] ──> [Incrementar posición (0..1535)] ──> [Calcular RGB en wheelColor(pos)] ──> [Actualizar LED] ──> [Esperar 10ms] ──┐
-                                                      ▲                                                                                                    │
-                                                      └────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
+![](Diagrama.jpg)
 ---
 
 ## 4. Conclusión
