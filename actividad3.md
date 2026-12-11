@@ -105,6 +105,7 @@ El siguiente código muestra la función encargada de calcular el degradado crom
 ![](.gitbook/assets/gradiente.gif.gif)
 
 ![](RGB.png.jpeg)
+
 ---
 
 ## 3. DIAGRAMAS LÓGICOS
