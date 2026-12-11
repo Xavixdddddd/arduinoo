@@ -102,7 +102,7 @@ El siguiente código muestra la función encargada de calcular el degradado crom
 2. Verificar que pasa por todos los colores del espectro (rojo, amarillo, verde, cian, azul y magenta).
 3. Comprobar que el ciclo se repite de forma infinita y fluida.
 
-![](.gitbook/assets/gradiente.gif.gif)
+![](gradiente.gif.gif)
 
 ![](RGB.png.jpeg)
 
