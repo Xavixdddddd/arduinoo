@@ -56,7 +56,7 @@ En esta práctica trabajamos con una placa **ESP32 / Wrover** acoplada a una *GP
 
 ![Montaje físico del LED RGB en protoboard con ESP32 WROOM](RGB.jpeg)
 
-* **Clip de prueba RGB (`rgb.gif.mp4`):** Muestra el LED RGB encendido en un tono amarillo-verdoso sobre el montaje en protoboard conectado al ESP32 WROOM y la *Extension Board*.
+* **Clip de prueba RGB (`rgb.gif.gif`):** Muestra el LED RGB encendido en un tono amarillo-verdoso sobre el montaje en protoboard conectado al ESP32 WROOM y la *Extension Board*.
 
 #### Código de referencia (Pines 4, 0 y 2)
 
